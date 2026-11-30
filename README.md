@@ -26,7 +26,7 @@ Detect motion using a PIR sensor connected to an ESP32 microcontroller (simulate
 
 ## Simulation & Email Output
 ### Wokwi Circuit & Serial Monitor
-![Wokwi Simulation](wokwi_output.png)
+https://chiyaa5.github.io/IoT-Motion-Detector-with-E-Mail-Alert/
 
 ### Email Alert Received
 ![Email Alert](email_alert.png)
